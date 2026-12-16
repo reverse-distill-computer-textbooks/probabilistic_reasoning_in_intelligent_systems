@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1. Reasoning when the facts are incomplete",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2. Updating beliefs with observations",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3. Graphs as compact descriptions of a joint model",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4. Local computation of posteriors",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5. Finding a coherent explanation",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6. Decisions and allocation of attention",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7. Uncertainty beyond discrete causal graphs",
+    "file": "docs/07.md"
+  },
+  {
+    "title": "8. Inferring the links of an uncertain model",
+    "file": "docs/08.md"
+  },
+  {
+    "title": "9. Alternatives and complements to Bayesian belief",
+    "file": "docs/09.md"
+  },
+  {
+    "title": "10. Default conclusions and numerical uncertainty",
+    "file": "docs/10.md"
+  },
+  {
+    "title": "Chapter 3 appendices: checking graphical claims",
+    "file": "docs/app-a.md"
+  },
+  {
+    "title": "Appendix 4-A. Computing joint event probabilities",
+    "file": "docs/app-b.md"
+  },
+  {
+    "title": "Appendices: continuous messages and latent trees",
+    "file": "docs/app-c.md"
+  }
+]

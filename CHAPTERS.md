@@ -1,0 +1,16 @@
+# Chapter index
+
+- [Start here](docs/start.md)
+- [1. Reasoning when the facts are incomplete](docs/01.md)
+- [2. Updating beliefs with observations](docs/02.md)
+- [3. Graphs as compact descriptions of a joint model](docs/03.md)
+- [4. Local computation of posteriors](docs/04.md)
+- [5. Finding a coherent explanation](docs/05.md)
+- [6. Decisions and allocation of attention](docs/06.md)
+- [7. Uncertainty beyond discrete causal graphs](docs/07.md)
+- [8. Inferring the links of an uncertain model](docs/08.md)
+- [9. Alternatives and complements to Bayesian belief](docs/09.md)
+- [10. Default conclusions and numerical uncertainty](docs/10.md)
+- [Chapter 3 appendices: checking graphical claims](docs/app-a.md)
+- [Appendix 4-A. Computing joint event probabilities](docs/app-b.md)
+- [Appendices: continuous messages and latent trees](docs/app-c.md)
